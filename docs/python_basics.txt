@@ -1,0 +1,7 @@
+Python is a high-level programming language created by Guido van Rossum and first released in 1991. It emphasises readability and uses indentation to define code blocks.
+
+A list in Python is an ordered, mutable collection written with square brackets. A tuple is an ordered but immutable collection written with parentheses.
+
+A dictionary stores key-value pairs and is written with curly braces. Keys must be hashable, and lookups take constant time on average.
+
+Virtual environments isolate project dependencies. Create one with python -m venv env and activate it before installing packages with pip.
