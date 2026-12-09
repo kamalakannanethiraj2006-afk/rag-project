@@ -1,0 +1,7 @@
+Solar panels convert sunlight into electricity using photovoltaic cells. Most residential panels are made of silicon and have an efficiency of 15 to 22 percent.
+
+A typical home solar system lasts 25 to 30 years. Panel output drops by about 0.5 percent each year, so a panel still produces roughly 85 percent of its original power after 25 years.
+
+Inverters convert the direct current produced by panels into alternating current used by household appliances. Inverters usually need replacing after 10 to 15 years.
+
+Battery storage lets a home use solar power at night. Lithium-ion batteries are the most common choice, with typical capacities between 5 and 15 kilowatt-hours.
